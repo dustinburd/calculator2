@@ -1,0 +1,17 @@
+{
+  "name": "Area Calculator",
+  "short_name": "AreaCalc",
+  "description": "A beautiful and responsive Area Calculator for Windows with Accelerometer support.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#8b5cf6",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "type": "image/svg+xml",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ]
+}
